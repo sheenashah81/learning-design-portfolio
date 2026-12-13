@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+.env
+*.log
+__pycache__/
+.ipynb_checkpoints/
+~$*
+# Local Word copies of the Markdown files
+docs/word*/
+private/

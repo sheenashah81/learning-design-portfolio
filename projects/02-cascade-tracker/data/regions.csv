@@ -1,0 +1,5 @@
+region_id,region_name,target_master_trainers,target_trainers,target_teachers
+R1,Northern Plains,6,20,300
+R2,Lake Basin,6,20,300
+R3,Coastal Belt,6,20,300
+R4,Central Highlands,6,20,300
