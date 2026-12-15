@@ -19,6 +19,7 @@ Each lesson uses specific learning-science principles: retrieval practice, spaci
 | [`lessons/02-giving-clear-instructions.md`](lessons/02-giving-clear-instructions.md) | Prompting as clear communication |
 | [`lessons/03-verify-it.md`](lessons/03-verify-it.md) | Checking AI output before trusting it |
 | [`lessons/04-using-ai-responsibly.md`](lessons/04-using-ai-responsibly.md) | Responsible use, privacy, honesty and the future of work |
+| [`lessons/curriculum-linked-classifying-computers.md`](lessons/curriculum-linked-classifying-computers.md) | A Grade 7 lesson built from a KICD curriculum design (draft) |
 | [`facilitator-guide.md`](facilitator-guide.md) | A 3-hour teacher PD session using a train-the-trainer approach |
 | [`materials/printables.md`](materials/printables.md) | Cards and handouts, to copy by hand or photocopy |
 | [`assessment/assessment-tools.md`](assessment/assessment-tools.md) | Learner rubric, exit tickets, a classroom observation checklist and a teacher survey |

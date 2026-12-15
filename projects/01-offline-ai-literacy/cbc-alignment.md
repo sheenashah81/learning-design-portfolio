@@ -1,6 +1,6 @@
 # CBC / CBE alignment
 
-> **Status: first-pass mapping. Needs verification.** I have mapped to the seven **core competencies** of Kenya's competency-based curriculum. I have **not** yet mapped to specific strands or sub-strands of any learning area. That requires the current KICD curriculum designs for the target grade, and must be checked before the module is described as "aligned".
+> **Status: first-pass mapping. Needs verification.** I have mapped to the seven **core competencies** of Kenya's competency-based curriculum. The four AI lessons are **not** yet mapped to specific strands or sub-strands. That requires the current KICD curriculum designs for the target grade, and must be checked before the module is described as "aligned".
 
 ## Core competencies
 
@@ -26,6 +26,10 @@ Junior-school learning areas where AI literacy could be taught or integrated: *I
 - Lesson 2 (clear instructions) → English: purposeful writing, instructions
 - Lesson 3 (verification) → English and Social Studies: evaluating sources
 - Lesson 4 (responsible use, work) → Social Studies, life skills
+
+## First strand-level link
+
+One [lesson plan on classifying computers](lessons/curriculum-linked-classifying-computers.md) is built from Grade 7 Pre-Technical Studies (revised 2024), sub-strand 1.3 Computer Concepts. The four AI lessons are **not** mapped to strands: their AI outcomes are not among the outcomes of that sub-strand.
 
 ## Not yet done
 

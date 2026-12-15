@@ -173,6 +173,20 @@ I deliberately left out myths such as "learning styles" and "left-brain/right-br
 
 ---
 
+## Step 7. Build one lesson from a curriculum design
+
+**What:** a 40-minute Grade 7 lesson on classifying computers, built from KICD Pre-Technical Studies (revised 2024), sub-strand 1.3.
+
+**Why:** Steps 1 to 6 started from our own outcomes. This step starts from the curriculum's requirement and works out how to deliver it without internet. A **sub-strand** is one topic within a larger **strand** (theme).
+
+**Why computers and not AI here?** The AI lessons remain the main project. The outcomes of sub-strand 1.3 are about computers and do not mention AI, so I did not force a match. This extra lesson shows how I work from a curriculum requirement; the mango activity can follow it as an optional extension.
+
+**How:** read the outcomes, choose one, replace the video with card sorting, and state what the lesson does not cover (using a real computer).
+
+**Result:** `lessons/curriculum-linked-classifying-computers.md`. Draft, not taught.
+
+---
+
 ## Project 01: where every file is
 
 | What | File |
@@ -180,10 +194,11 @@ I deliberately left out myths such as "learning styles" and "left-brain/right-br
 | Overview and limitations | `projects/01-offline-ai-literacy/README.md` |
 | Teacher session | `facilitator-guide.md` |
 | Learner lessons | `lessons/01` to `lessons/04` |
+| Curriculum-linked lesson | `lessons/curriculum-linked-classifying-computers.md` |
 | Cards and answer keys | `materials/printables.md` |
 | Measurement tools | `assessment/assessment-tools.md` |
 | Learning-science reasoning | `design-rationale.md` |
 | Curriculum mapping | `cbc-alignment.md` |
 
 ## Project 01: not yet done
-The lessons are not yet mapped to specific KICD curriculum strands.
+The four AI lessons are not mapped to specific KICD curriculum strands.
